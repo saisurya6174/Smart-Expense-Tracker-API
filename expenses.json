@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Lunch",
+    "amount": 12.5,
+    "category": "Food",
+    "date": "2024-06-01",
+    "id": "31e0ea13-7410-4066-afa9-53fdfde8b704"
+  },
+  {
+    "title": "Rent",
+    "amount": 800.0,
+    "category": "Housing",
+    "date": "2024-06-01",
+    "id": "c2ea48a2-4bc6-4a17-84e7-807075aee6da"
+  },
+  {
+    "title": "Internet Bill",
+    "amount": 49.99,
+    "category": "Utilities",
+    "date": "2024-06-02",
+    "id": "51b089fb-f639-4021-96ca-5e1b92ec9f4f"
+  },
+  {
+    "title": "Breakfast",
+    "amount": 8.5,
+    "category": "Food",
+    "date": "2024-06-03",
+    "id": "d03d3264-3f3c-4f52-967d-22a5241b553a"
+  },
+  {
+    "title": "Movie Tickets",
+    "amount": 24.0,
+    "category": "Entertainment",
+    "date": "2024-06-04",
+    "id": "2f94f6b5-0d53-4b6b-b7b9-6851508ca4cf"
+  },
+  {
+    "title": "Petrol",
+    "amount": 55.0,
+    "category": "Transport",
+    "date": "2024-06-05",
+    "id": "a7e6cac5-be3f-4a5a-9207-05b7ba3184ba"
+  },
+  {
+    "title": "string",
+    "amount": 1.0,
+    "category": "string",
+    "date": "2026-08-01",
+    "id": "5a941b28-70a8-42f8-b7c4-07c89492be18"
+  },
+  {
+    "title": "string",
+    "amount": 1.0,
+    "category": "string",
+    "date": "2026-08-01",
+    "id": "553d8879-5e20-4e03-bd54-9324fae978aa"
+  },
+  {
+    "title": "Lunch",
+    "amount": 12.5,
+    "category": "Food",
+    "date": "2024-06-01",
+    "id": "56df328d-a027-4e91-bb22-c22fac245662"
+  }
+]
